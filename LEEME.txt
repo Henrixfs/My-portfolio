@@ -1,0 +1,29 @@
+PORTAFOLIO WEB - PROYECTO FINAL (IS-882 Desarrollo Web)
+Autor: Henry Josue Flores Saras
+Tecnologías: solo HTML, CSS y JavaScript (sin bibliotecas). Funciona sin internet.
+
+Cómo ejecutar la demostración
+1. Descomprime esta carpeta.
+2. Ábrela en Visual Studio Code (Archivo > Abrir carpeta).
+3. Clic derecho sobre index.html > "Open with Live Server".
+
+Qué mostrar en la exposición (las 9 tareas)
+1-2. Nombre en la barra y efecto al pasar el cursor por el menú (negrita y subrayado).
+3.   Portada "Sobre mí" con la foto, el texto que se escribe solo y la red de partículas
+     (mueve el mouse sobre la portada: los puntos lo siguen).
+4.   Habilidades: las barras se llenan al bajar; las tarjetas se inclinan con el mouse.
+5.   Proyectos: prueba los filtros Web, Redes e IA y datos.
+6.   Recomendaciones: tres bloques con firma.
+7-9. Escribe un nombre y un mensaje y pulsa "Enviar": aparece la ventana de
+     confirmación y se agrega un bloque nuevo (el contador sube a 4).
+     Si envías el mensaje vacío, el campo se pone rojo y no se envía nada.
+8.   Baja hasta el final y pulsa el botón redondo: vuelve al inicio.
+
+Extras: botón luna/sol para el tema claro, menú de celular (achica la ventana),
+barra de progreso arriba y punto que marca la sección visible.
+
+Archivos
+- index.html  : estructura y contenido.
+- style.css   : estilos (12 bloques comentados).
+- script.js   : addRecommendation(), showPopup() y funciones de interfaz.
+- img/        : foto, logotipos e íconos.   - fonts/ : fuente Poppins.
